@@ -41,4 +41,4 @@ git branch --set-upstream master origin/master
 git push -u origin master
 ```
 
-**Pronto**, nós já podemos sincronizar com o github. Agora você pode dar o **git pull** para enviar sua branch e continuar o trabalho
+**Pronto**, nós já podemos sincronizar com o github. Agora você pode dar o **git pull** para baixar os dados atualizados do servidor e continuar trabalhando.
