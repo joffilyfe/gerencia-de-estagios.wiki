@@ -18,4 +18,27 @@ Agora adicionamos o novo
 ```bash
 git remote add origin https://github.com/joffilyfe/gerencia-de-estagios.git
 ```
+### Etapa importante
+
+Se tentarmos agora rodar um git pull nós iremos receber a seguinte mensagem
+```bash
+git pull                                                                              master ✭ ✱ ◼
+There is no tracking information for the current branch.
+Please specify which branch you want to merge with.
+See git-pull(1) for details.
+
+    git pull <remote> <branch>
+
+If you wish to set tracking information for this branch you can do so with:
+
+    git branch --set-upstream-to=origin/<branch> master
+```
+
+Para resolver isso nós precisamos setar o upstream na branch master.
+```bash
+git checkout master
+git branch --set-upstream master origin/master
+git push -u origin master
+```
+
 **Pronto**, nós já podemos sincronizar com o github. Agora você pode dar o **git pull** para enviar sua branch e continuar o trabalho
