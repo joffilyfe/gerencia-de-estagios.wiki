@@ -5,7 +5,7 @@
 * Todas as informações do projeto devem ser atualizadas constantemente no ambiente de gerenciamento.
 * Todas as solicitações de mudanças devem ser feitas através do ambiente de gerenciamento de mudanças. O processo da solicitação está descrito na Home do Wiki. 
 
-Eventos de comunicação
+## Eventos de comunicação
 O projeto terá o os seguintes eventos de comunicação:
 * Sprint Planning Meeting
   * Objetivo: Esse evento tem o objetivo de definir o que será feito durante a Sprint. Serão priorizadas de acordo com sua importância e valor que agregam ao projeto. Esta decisão é tomada coletivamente. 
