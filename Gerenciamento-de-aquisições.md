@@ -20,6 +20,6 @@
 ## Alocação financeira para o gerenciamento das aquisições
 * Toda aquisição que precisa ser realizada, após serem feitas as devidas avaliações, deve ser designada a partir do orçamento inicial do projeto, orçamento o qual deve possuir uma reserva para custos que podem surgir no desenvolvimento do projeto.
 
-## Anexos ou inclusos (no mínimo uma aquisição):
+## Aquisições :
 * Foi adquirido um servidor para hospedagem do ambiente de homologação.
   * O servidor virtual foi alugado na empresa Digital Ocean no valor de R$ 37,00.
